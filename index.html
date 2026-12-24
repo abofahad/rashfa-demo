@@ -2,6 +2,22 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="utf-8">
+<script>
+// Rashfa moved. Anyone with ratings or crops kept in this browser stays here, with a line pointing to the new address.
+{const go=()=>'https://rashfa.rifqa.workers.dev/'+location.hash,get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch{return null}},me=get('rashfa.me');
+if(!(me||get('rashfa.saved')?.length))location.replace(go());
+else addEventListener('DOMContentLoaded',()=>{const n=document.createElement('p');n.style.cssText='margin:0;padding:10px 16px;background:#F6E9EA;color:#561824;text-align:center;font-size:15px;line-height:1.6';n.innerHTML='رشفة انتقلت لعنوان جديد، واللي حفظته هنا باقي على جهازك. <a style="font-weight:600;text-decoration:underline">افتح الجديد</a>';const a=n.querySelector('a');a.href=go();a.addEventListener('click',()=>a.href=go());document.body.prepend(n)})}
+</script>
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="رشفة">
+  <meta property="og:locale" content="ar_SA">
+  <meta property="og:title" content="رشفة | شوف وش يقولون عن البن، قبل لا تشتريه">
+  <meta property="og:description" content="تقييمات محاصيل القهوة المختصة في السعودية، وتقدر تضيف تقييمك.">
+  <meta property="og:url" content="https://rashfa.rifqa.workers.dev/">
+  <meta property="og:image" content="https://rashfa.rifqa.workers.dev/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>رشفة | شوف وش يقولون عن البن، قبل لا تشتريه</title>
   <meta name="claude:search" content="نسخة عرض من رشفة، تقييمات محاصيل القهوة المختصة في السعودية من مشترين المتاجر وأهل القهوة في تيك توك. واجهة عربية بعنّابي وكروت بيضاء، وكل محصول بصورة كيسه وتقييمه.">
